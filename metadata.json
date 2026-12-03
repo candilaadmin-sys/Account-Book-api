@@ -1,0 +1,8 @@
+{
+  "name": "Remix Account Book",
+  "description": "Financial account book tracking company profit, investments, salaries, vendor lists with payment dates, and customer payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
